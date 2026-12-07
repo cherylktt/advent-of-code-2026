@@ -48,3 +48,24 @@ connections = convert_to_dict(input)
 inner = filter_inner_dict(connections)
 print(inner)
 
+
+# part 2
+# the logic is i choose one corner randomly, name it A(0,0)
+# then i find another corner along the same edge, name it B(0,N-1)
+
+# for every point (i,j),
+# dist from A = i+j
+# dist from B = i+(N-1-j)
+
+# solve
+# 2i = (distA - j) + (distB - N + 1 + j)
+# i = (distA + distB - (N-1))/2
+# j = (distA - distB + (N-1))/2
+
+# so now every point has a position relative to A and B
+# then find out where 1,2 and 3 is
+# use that to shift the relative position to the actual coords
+# use that same shift on idx 2026
+
+
+
